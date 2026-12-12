@@ -8,9 +8,9 @@
 	{{- else if eq .Section "docs" -}}
 		<h1>{{ .Title }}</h1>
 		{{- /* .Parent.Content */ -}}
-		{{- if and (isset .Params "date") (ne .Params.date "") -}}
-			{{- $dateMachine := .Params.date | time.Format "2006-01-02T15:04:05-07:00" -}}
-			{{- $dateHuman := .Params.date | time.Format ":date_long" -}}
+		{{- if and (isset .Params "date") (ne .Date "") -}}
+			{{- $dateMachine := .Date | time.Format "2006-01-02T15:04:05-07:00" -}}
+			{{- $dateHuman := .Date | time.Format ":date_long" -}}
 			<time datetime="{{ $dateMachine }}">{{ $dateHuman }}</time>
 		{{- end -}}
 		<br>
@@ -25,7 +25,7 @@
 	{{- else -}}
 		<h1>{{ .Title }}</h1>
 
-		{{- if and (isset .Params "date") (ne .Params.date "") -}}
+		{{- if and (isset .Params "date") (ne .Date "") -}}
 			{{- $dateMachine := .Date | time.Format "2006-01-02T15:04:05-07:00" -}}
 			{{- $dateHuman := .Date | time.Format ":date_long" -}}
 			<time datetime="{{ $dateMachine }}">{{ $dateHuman }}</time>
