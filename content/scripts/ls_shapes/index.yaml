@@ -1,6 +1,6 @@
 Author: Rai López
-Version: 0.4.2
-Build: 20251011-2117
+Version: 0.4.3
+Build: 20261123-1606
 Images: ["/scripts/ls_shapes/assets/icon.png"]
 Flags: [BETA, UPD!]
 Readmes: true
@@ -15,7 +15,7 @@ Shields:
     ddl: true
   - src: https://img.shields.io/github/release/lost-scripts/ls_shapes
     url: https://github.com/lost-scripts/ls_shapes/releases/latest
-    alt: Go to release in GitHub...
-  - src: https://img.shields.io/badge/for-Moho_Pro_14.3+_(Win)-orange
+    alt: Go to the release in GitHub...
+  - src: https://img.shields.io/badge/for-Moho_Pro_14.5+_(Win)-orange
     url: https://moho.lostmarble.com/
-    alt: Go to Moho® website...
+    alt: Go to the Moho® website...

@@ -19,8 +19,8 @@ Aliases: [/scripts/ls_shapes_window/]
         </td>
         <td align='right' valign='middle' width='916' nowrap>
             <a href='https://github.com/lost-scripts/ls_shapes/releases/latest/download/ls_shapes.zip' title='Download latest version...'><img src='https://img.shields.io/github/downloads/lost-scripts/ls_shapes/total?logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cGF0aCBmaWxsPSIjZWVlIiBkPSJNMjg4IDMyYTMyIDMyIDAgMSAwLTY0IDB2MjQzbC03My03NGEzMiAzMiAwIDAgMC00NiA0NmwxMjggMTI4YzEzIDEyIDMzIDEyIDQ2IDBsMTI4LTEyOGEzMiAzMiAwIDAgMC00Ni00NmwtNzMgNzRWMzJ6TTY0IDM1MmMtMzUgMC02NCAyOS02NCA2NHYzMmMwIDM1IDI5IDY0IDY0IDY0aDM4NGMzNSAwIDY0LTI5IDY0LTY0di0zMmMwLTM1LTI5LTY0LTY0LTY0SDM0N2wtNDYgNDVhNjQgNjQgMCAwIDEtOTAgMGwtNDUtNDVINjR6bTM2OCA1NmEyNCAyNCAwIDEgMSAwIDQ4IDI0IDI0IDAgMSAxIDAtNDh6Ii8+PC9zdmc+&color=blue&label=Download' alt='Download'></a> 
-            <a href='https://github.com/lost-scripts/ls_shapes/releases/latest' title='Go to release in GitHub...'><img src='https://img.shields.io/github/v/release/lost-scripts/ls_shapes?logo=github&color=yellow&label=Release' alt='Release'></a> 
-            <a href='https://moho.lostmarble.com/' title='Go to Moho® homepage...'><img src='https://img.shields.io/badge/For-Moho_Moho®_14.3+_Pro-orange' alt='Moho'></a> 
+            <a href='https://github.com/lost-scripts/ls_shapes/releases/latest' title='Go to the release in GitHub...'><img src='https://img.shields.io/github/v/release/lost-scripts/ls_shapes?logo=github&color=yellow&label=Release' alt='Release'></a> 
+            <a href='https://moho.lostmarble.com/' title='Go to the Moho® homepage...'><img src='https://img.shields.io/badge/For-Moho_Moho®_14.5+_Pro-orange' alt='Moho'></a> 
         </td>
     </tr>
 </table>
@@ -133,15 +133,15 @@ Y eso es todo! El script debería aparecer en la paleta *Herramientas* y/o dentr
 
 ## Uso
 
-1. **Abrir**: Abre la ventana *Shapes* desde la paleta *Herramientas* de Moho® o mediante su entrada en el menú *Guiones*.
-2. **Usar**: Ahora puedes mantenerla abierta permanentemente para visualizar y realizar diversas operaciones relacionadas con los vectores de Moho®.
-3. **Personalizar**: Despliega el *Menú Principal* de la ventana (arriba a la izquierda ≡) para acceder a diferentes ajustes y acciones.
+1. **Abrir**: Abre la ventana *Shapes* desde la paleta *Herramientas* de Moho® o mediante su entrada de menú *Guiones >- Lost Scrits*.
+2. **Usar**: Ahora puedes dejarla abierta permanentemente para visualizar y realizar diversas operaciones relacionadas con vectores en Moho®.
+3. **Personalizar**: Despliega el *Menú Principal* de la ventana (≡ arriba a la izquierda) para acceder a diferentes ajustes y acciones.
 4. **Tooltips**: Mantén el cursor sobre los distintos elementos, especialmente con *Beginners Mode* activado, para obtener pistas sobre su funcionalidad.
-5. **Ayuda rápida**: También hay un práctico diálogo con abundante información útil accesible desde *Menú principal > Ayuda...*
+5. **Ayuda rápida**: También hay un práctico diálogo con abundante información útil fácilmente accesible desde *Menú principal > Ayuda...*
 
 <br>
 
-![HELP](https://raw.githubusercontent.com/lost-scripts/ls_shapes/refs/heads/main/ScriptResources/ls_shapes/HELP.png "Imagen de guía rápida")
+![HELP Image](assets/HELP.png "Imagen de guía rápida")
 
 <br>
 

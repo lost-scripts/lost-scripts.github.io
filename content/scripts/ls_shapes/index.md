@@ -120,21 +120,21 @@ And that's all! The script should appear in *Tools* palette and/or under *Script
 
 ## Usage
 
-1. **Opening**: Open *Shapes Window* from Moho's *Tools* palette or via its entry in the *Scripts* menu.
+1. **Opening**: Open *Shapes Window* from Moho's *Tools* palette or via its menu entry in the *Scripts >- Lost Scrits*.
 2. **Operating**: You can now keep it permanently open to visualize and performing various operations related to Moho® vectors.
-3. **Customizing**: Unfold window's *Main Menu* (at top left ≡) to access different settings & actions.
+3. **Customizing**: Unfold window's *Main Menu* (≡ at top left) to access different settings & actions.
 4. **Tooltips**: If *Beginners Mode* is checked, holding the cursor over the different elements will give a hint of their functionality.
 5. **Quick Help**: There is also a handy dialog with plenty of valuable info accessible via *Main Menu > Help...*
 
 <br>
 
-![HELP](https://raw.githubusercontent.com/lost-scripts/ls_shapes/refs/heads/main/ScriptResources/ls_shapes/HELP.png "Quick Help Image")
+![HELP Image](assets/HELP.png "Quick Help Image")
 
 <br>
 
 ## Collab & Support
 
-Suggestions and bugs can be reported in the [<i>Issues</i>](https://github.com/lost-scripts/ls_shapes/issues "Go to ''Issues'' section") section (preferably) or in the corresponding topic, if any, in [<i>Scripting</i>](https://www.lostmarble.com/forum/viewforum.php?f=12 "Go to Lost Marble Forum's ''Scripting'' section") section of the [<i>Lost Marble Forum</i>](https://www.lostmarble.com/forum "Go to the ''Lost Marble Forum''").
+Suggestions and bugs can be reported in the [<i>Issues</i>](https://github.com/lost-scripts/ls_shapes/issues "Go to the ''Issues'' section") section (preferably) or in the corresponding topic, if any, in [<i>Scripting</i>](https://www.lostmarble.com/forum/viewforum.php?f=12 "Go to the Lost Marble Forum ''Scripting'' section") section of the [<i>Lost Marble Forum</i>](https://www.lostmarble.com/forum "Go to the ''Lost Marble Forum''").
 
 <br>
 
