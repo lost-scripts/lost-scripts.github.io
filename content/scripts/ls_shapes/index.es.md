@@ -3,7 +3,7 @@ Title: LS Shapes Window
 Description: Paleta de formas y utilidades para una mejor gestión de vectores en Moho®
 Tags: [vectors, shapes]
 Date: 2023-10-20 17:29:50
-Modified: 2025-10-11 22:15:00
+Modified: 2026-12-14 15:14:00
 Aliases: [/scripts/ls_shapes_window/]
 ---
 
@@ -105,12 +105,12 @@ Paleta persistente de formas con utilidades para una mejor gestión de los vecto
 - Renombra, reordena, oculta/muestra, etc. uno o varios elementos con facilidad.
 - Nuevas maneras de crear formas (incluso *formas apiladas*) sin importar la herramienta actual.
 - Asistentes de selección de formas: Seleccionar todo, Inverso, Similar, Idéntico...
-- *Selección basada en puntos* mejorada y sensible al modo.
+- *Selección basada en puntos* mejorada, opcional y sensible al modo.
 - Gestión, selección y creación de *Estilos* mejoradas.
 - Gestión, reordenación y modificación de *grupos de puntos* mejoradas.
 - Muchas paletas/muestras de color interactivas (¡y puedes crear las tuyas fácilmente!).
-- Modelo de color HSV y funciones de recoloreado, además de muchas otras utilidades.
-- Varios modos de visualización de ventana para adaptarse mejor a tus necesidades.
+- Modelo de color HSV, con *Auto-Ink* y funciones de recoloreado, además de muchas otras utilidades.
+- Varios modos de visualización de ventana y adaptabilidad para ajustarse a tus necesidades.
 - Y cómo no... ¡mucho más!
 
 <br>

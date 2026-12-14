@@ -92,12 +92,12 @@ Persistent shape palette plus helpers for better handling of Moho® vectors in g
 - Rename, reorder, hide/show, etc. one or more elements with ease.
 - New ways of shape creation (including *stacked shapes*) no matter the current tool.
 - Shape selection helpers: Select all, Inverse, Similar, Identical...
-- Enhanced and mode-sensitive *Point-Based Selection*.
+- Enhanced, optional, and mode-sensitive *Point-Based Selection*.
 - Improved *Style* handling, picking and creation.
 - Improved *Point Group* management, reordering and modification.
 - Many interactive "live" Swatches (and you can easily make your own!).
-- HSV color model and recoloring features, plus many other helpful utilities.
-- Several window display modes to better suit your needs.
+- HSV color model, including *Auto-Ink* and recoloring features, plus many other helpful utilities.
+- Several window display modes and adaptability to better suit your needs.
 - And... much more!
 
 <br>
