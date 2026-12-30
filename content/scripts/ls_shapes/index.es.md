@@ -3,7 +3,7 @@ Title: LS Shapes Window
 Description: Paleta de formas y utilidades para una mejor gestión de vectores en Moho®
 Tags: [vectors, shapes]
 Date: 2023-10-20 17:29:50
-Modified: 2026-12-14 15:14:00
+Modified: 2026-12-29 18:06:00
 Aliases: [/scripts/ls_shapes_window/]
 ---
 
@@ -110,6 +110,7 @@ Paleta persistente de formas con utilidades para una mejor gestión de los vecto
 - Gestión, reordenación y modificación de *grupos de puntos* mejoradas.
 - Muchas paletas/muestras de color interactivas (¡y puedes crear las tuyas fácilmente!).
 - Modelo de color HSV, con *Auto-Ink* y funciones de recoloreado, además de muchas otras utilidades.
+- Combina varias capas vectoriales en una sola (incluso conservando algunas propiedades no copiables).
 - Varios modos de visualización de ventana y adaptabilidad para ajustarse a tus necesidades.
 - Y cómo no... ¡mucho más!
 
@@ -133,10 +134,10 @@ Y eso es todo! El script debería aparecer en la paleta *Herramientas* y/o dentr
 
 ## Uso
 
-1. **Abrir**: Abre la ventana *Shapes* desde la paleta *Herramientas* de Moho® o mediante su entrada de menú *Guiones >- Lost Scrits*.
-2. **Usar**: Ahora puedes dejarla abierta permanentemente para visualizar y realizar diversas operaciones relacionadas con vectores en Moho®.
-3. **Personalizar**: Despliega el *Menú Principal* de la ventana (≡ arriba a la izquierda) para acceder a diferentes ajustes y acciones.
-4. **Tooltips**: Mantén el cursor sobre los distintos elementos, especialmente con *Beginners Mode* activado, para obtener pistas sobre su funcionalidad.
+1. **Abrir**: Abre la ventana *Shapes* desde la paleta *Herramientas* de Moho® o mediante su entrada de menú *Guiones >- Lost Scripts*.
+2. **Usar**: Ahora puedes dejarla abierta permanentemente para visualizar y realizar diversas operaciones relacionadas con los vectores de Moho®.
+3. **Personalizar**: Despliega el *Menú principal* de la ventana (≡ arriba a la izquierda) para acceder a diferentes ajustes y acciones.
+4. **Tooltips**: Si *Beginners Mode* está activado, mantener el cursor sobre los distintos elementos te dará pistas sobre su funcionalidad.
 5. **Ayuda rápida**: También hay un práctico diálogo con abundante información útil fácilmente accesible desde *Menú principal > Ayuda...*
 
 <br>
